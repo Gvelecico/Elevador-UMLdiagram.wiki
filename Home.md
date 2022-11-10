@@ -1,4 +1,4 @@
 Projeto elevador.
 
-https://mdooh.progic.com.br/wp-content/uploads/2016/05/hotel_elevador.jpg
+![image](https://user-images.githubusercontent.com/101369072/200969933-76412833-a6ba-4e9c-b824-959ea1dc481e.png)
 
