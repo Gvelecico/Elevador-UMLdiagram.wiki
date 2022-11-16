@@ -18,6 +18,6 @@
 * [(UC_04) | Usuario vip]()
 * [(UC_05) | Detecta Incendio]()
 * [(UC_06) | Emergencias Diversas]()
-* [(UC_07) | Capacidade Carga]()
+* [(UC_07) | Capacidade Carga](https://github.com/Gvelecico/teste/wiki/(UC_07)-%7C-Capacidade-Carga)
 
 
