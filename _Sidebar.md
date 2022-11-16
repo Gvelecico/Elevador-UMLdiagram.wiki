@@ -12,9 +12,9 @@
 
 
 **Especificações de Caso de Uso**
-* [(UC_01) | Gerenciar usuarios]()
+* [(UC_01) | Gerenciar elevadores]()
 * [(UC_02) | Selecionar andar]()
-* [(UC_03) | Agenda Consulta]()
+* [(UC_03) | ]()
 * [(UC_04) | Usuario vip]()
 * [(UC_05) | Detecta Incendio]()
 * [(UC_06) | Emergencias Diversas]()
