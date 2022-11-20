@@ -16,7 +16,7 @@
 * [(UC_02) | Selecionar andar]()
 * [(UC_03) | ]()
 * [(UC_04) | Usuario vip]()
-* [(UC_05) | Detecta Incendio]()
+* [(UC_05) | Detecta Incendio](https://github.com/Gvelecico/teste/wiki/(UC_05)-%7C-Detecta-Incendio)
 * [(UC_06) | Emergencias Diversas]()
 * [(UC_07) | Capacidade Carga](https://github.com/Gvelecico/teste/wiki/(UC_07)-%7C-Capacidade-Carga)
 
