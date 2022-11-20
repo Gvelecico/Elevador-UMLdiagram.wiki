@@ -13,7 +13,7 @@
 
 **Especificações de Caso de Uso**
 * [(UC_01) | Gerenciar elevadores]()
-* [(UC_02) | Selecionar andar]()
+* [(UC_02) | Selecionar andar](https://github.com/Gvelecico/teste/wiki/(UC_02)-%7C-Seleciona-Andar)
 * [(UC_03) | ]()
 * [(UC_04) | Usuario vip]()
 * [(UC_05) | Detecta Incendio](https://github.com/Gvelecico/teste/wiki/(UC_05)-%7C-Detecta-Incendio)
