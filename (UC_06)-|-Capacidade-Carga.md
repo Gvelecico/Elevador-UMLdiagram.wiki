@@ -1,6 +1,6 @@
 |           | Caso de Uso| | |
 |:-----------|--------------------------| --------------------------|  --------------------------|
-|Identificação | UC_07|
+|Identificação | UC_06|
 |Função| Alertar usuario que o limite de carga foi exceeded |
 |Atores | Usuario, Sistema, Operador|
 |Pré-condições| Exceder o peso de carga do elevador|
