@@ -15,7 +15,7 @@
 * [(UC_01) | Gerenciar elevadores](https://github.com/Gvelecico/teste/wiki/(UC_01)-%7C-Gerenciar-elevadores)
 * [(UC_02) | Selecionar andar](https://github.com/Gvelecico/teste/wiki/(UC_02)-%7C-Seleciona-Andar)
 * [(UC_03) | Usuario vip](https://github.com/Gvelecico/teste/wiki/%28UC_03%29-%7C-Usuario-vip/_edit)
-* [(UC_04) | Detecta Incendio](https://github.com/Gvelecico/teste/wiki/(UC_05)-%7C-Detecta-Incendio)
+* [(UC_04) | Detecta Incendio](https://github.com/Gvelecico/teste/wiki/(UC_04)-%7C-Detecta-Incendio)
 * [(UC_05) | Emergencias Diversas]()
 * [(UC_06) | Capacidade Carga](https://github.com/Gvelecico/teste/wiki/(UC_07)-%7C-Capacidade-Carga)
 
