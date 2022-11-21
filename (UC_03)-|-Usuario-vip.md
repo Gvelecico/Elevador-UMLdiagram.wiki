@@ -1,6 +1,6 @@
 |           | Caso de Uso| | |
 |:-----------|--------------------------| --------------------------|  --------------------------|
-|Identificação | UC_04|
+|Identificação | UC_03
 |Função| Cadastra usuario VIP |
 |Atores | Funcionario Hotel, Usuario VIP, Sistema|
 |Pré-condições| Usuario vip precisa ser aprovado pelo hotel em que está hospedado |
