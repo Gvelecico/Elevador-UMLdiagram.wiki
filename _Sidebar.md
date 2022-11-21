@@ -12,12 +12,11 @@
 
 
 **Especificações de Caso de Uso**
-* [(UC_01) | Gerenciar elevadores]()
+* [(UC_01) | Gerenciar elevadores](https://github.com/Gvelecico/teste/wiki/(UC_01)-%7C-Gerenciar-elevadores)
 * [(UC_02) | Selecionar andar](https://github.com/Gvelecico/teste/wiki/(UC_02)-%7C-Seleciona-Andar)
-* [(UC_03) | ]()
-* [(UC_04) | Usuario vip](https://github.com/Gvelecico/teste/wiki/(UC_04)-%7C-Usuario-vip)
-* [(UC_05) | Detecta Incendio](https://github.com/Gvelecico/teste/wiki/(UC_05)-%7C-Detecta-Incendio)
-* [(UC_06) | Emergencias Diversas]()
-* [(UC_07) | Capacidade Carga](https://github.com/Gvelecico/teste/wiki/(UC_07)-%7C-Capacidade-Carga)
+* [(UC_03) | Usuario vip](https://github.com/Gvelecico/teste/wiki/(UC_04)-%7C-Usuario-vip)
+* [(UC_04) | Detecta Incendio](https://github.com/Gvelecico/teste/wiki/(UC_05)-%7C-Detecta-Incendio)
+* [(UC_05) | Emergencias Diversas]()
+* [(UC_06) | Capacidade Carga](https://github.com/Gvelecico/teste/wiki/(UC_07)-%7C-Capacidade-Carga)
 
 
