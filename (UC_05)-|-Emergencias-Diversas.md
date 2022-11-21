@@ -1,6 +1,6 @@
 |           | Caso de Uso| | |
 |:-----------|--------------------------| --------------------------|  --------------------------|
-|Identificação | UC_06|
+|Identificação | UC_05|
 |Função| Emergencias diversas |
 |Atores | Usuario, Sistema, Operador|
 |Pré-condições| Algo fora do normal tenha que ter acontecido com o elevador|
