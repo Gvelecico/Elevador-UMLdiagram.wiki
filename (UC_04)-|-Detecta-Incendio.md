@@ -1,6 +1,6 @@
 |           | Caso de Uso| | 
 |:-----------|--------------------------| --------------------------|  
-|Identificação | UC_05|
+|Identificação | UC_04|
 |Função| Detecta Incendio no elevador |
 |Atores | Sistema, Operador|
 |Pré-condições| Exceder o peso de carga do elevador|
