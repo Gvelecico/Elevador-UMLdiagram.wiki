@@ -39,6 +39,14 @@ Centro de Controle
 -------
 ![image](https://user-images.githubusercontent.com/101369072/203609772-a6c3496a-063d-4745-81ad-cb66ad1ffa2a.png)
 
+Funcionario Hotel
+-------
+
+![image](https://user-images.githubusercontent.com/101369072/203612019-7ac71e29-3f10-403e-ae4d-384753ce455f.png)
+
+
+Usuario elevador
+-------
 
 
 
