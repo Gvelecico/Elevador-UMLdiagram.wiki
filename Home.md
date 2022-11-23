@@ -34,4 +34,5 @@ Os requisitos apresentados para este sistema estão listados na tabela abaixo.
 |Integrantes|RA|
 |:-|-|
 Gustavo Velecico| 22.120.044-7|
+Guilherme Brigagão Cabelo| 22.120.071-0|
 
