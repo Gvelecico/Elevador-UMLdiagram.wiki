@@ -8,7 +8,7 @@
 * [Diagrama de Sequência](https://github.com/Gvelecico/teste/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
 * [Diagrama de Estados](https://github.com/Gvelecico/teste/wiki/Diagrama-de-Estados)<br>
 * [Diagrama de Atividades](https://github.com/Gvelecico/teste/wiki/Diagrama-de-atividades)<br>
-* [Diagrama de Componentes e Implantação]()
+* [Diagrama de Componentes e Implantação](https://github.com/Gvelecico/teste/wiki/Diagrama-de-Componentes-e-Implantação)
 
 
 **Especificações de Caso de Uso**
