@@ -48,6 +48,7 @@ Funcionario Hotel
 Usuario elevador
 -------
 
+![image](https://user-images.githubusercontent.com/101369072/203619488-83f10b1c-2275-460a-afa5-da3ec2ccabbd.png)
 
 
 
