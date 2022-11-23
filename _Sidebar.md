@@ -3,7 +3,7 @@
 * [Home](https://github.com/Gvelecico/teste/wiki)
 
 **Diagramas**
-* [Casos de Uso]()<br>
+* [Casos de Uso](https://github.com/Gvelecico/teste/wiki/Casos-de-Uso)<br>
 * [Diagrama de Classes](https://github.com/Gvelecico/teste/wiki/Diagrama-de-Classes)<br>
 * [Diagrama de Sequência](https://github.com/Gvelecico/teste/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
 * [Diagrama de Estados]()<br>
