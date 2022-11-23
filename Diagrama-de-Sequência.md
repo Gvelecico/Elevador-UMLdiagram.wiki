@@ -8,32 +8,31 @@ UC_01 Gerenciador de elevadores
 
 ***
 
-UC_02
+UC_02 Selecionar andar
 
 
 ***
 
 
-UC_03
+UC_03 Usuário VIP
 
 
 ***
 
 
-UC_04
+UC_04 Detecta Incêndio
 
 
 ***
 
 
-UC_05
+UC_05 Emergências Diversas
 
 ***
 
-UC_06
+UC_06 Capacidade Carga
 
 
 ***
 
-UC_07
 
