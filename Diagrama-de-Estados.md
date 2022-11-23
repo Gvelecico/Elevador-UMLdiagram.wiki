@@ -21,3 +21,21 @@ Operador
 
 
 ![image](https://user-images.githubusercontent.com/101369072/203577207-e3920d09-78a2-4858-a1a6-63c35ed08502.png)
+
+
+Logs
+-------
+
+![image](https://user-images.githubusercontent.com/101369072/203580709-64c864e3-a4c3-4b2f-bf8a-d7affafe1b9a.png)
+
+
+Usuario Master
+-------
+
+![image](https://user-images.githubusercontent.com/101369072/203583125-cdb5a557-aa14-4d2b-ac0d-856de5c6de2b.png)
+
+
+
+
+
+
