@@ -50,5 +50,7 @@ Usuario elevador
 
 ![image](https://user-images.githubusercontent.com/101369072/203619488-83f10b1c-2275-460a-afa5-da3ec2ccabbd.png)
 
-
+Hotel
+-------
+![image](https://user-images.githubusercontent.com/101369072/203622893-bc808ec6-82ee-4308-8d84-bf455ee2b258.png)
 
