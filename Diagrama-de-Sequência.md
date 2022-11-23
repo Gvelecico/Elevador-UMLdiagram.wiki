@@ -35,6 +35,8 @@
 
 **UC_05 Emergências Diversas**
 
+![Sequencial ut2-Página-4 drawio](https://user-images.githubusercontent.com/4358822/203455996-0a1ea121-0fb4-4775-baaa-9e188391d385.png)
+
 ***
 
 **UC_06 Capacidade Carga**
