@@ -35,6 +35,10 @@ Usuario Master
 ![image](https://user-images.githubusercontent.com/101369072/203583125-cdb5a557-aa14-4d2b-ac0d-856de5c6de2b.png)
 
 
+Centro de Controle
+-------
+![image](https://user-images.githubusercontent.com/101369072/203609772-a6c3496a-063d-4745-81ad-cb66ad1ffa2a.png)
+
 
 
 
