@@ -20,6 +20,7 @@
 
 **UC_03 Usuário VIP**
 
+![Sequencial ut2-Página-2 drawio](https://user-images.githubusercontent.com/4358822/203454509-4168b846-9a0c-4a8f-8482-b0c1bf0b2b79.png)
 
 ***
 
