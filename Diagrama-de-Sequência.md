@@ -12,6 +12,8 @@
 
 **UC_02 Selecionar andar**
 
+![Sequencial ut2 drawio](https://user-images.githubusercontent.com/4358822/203453416-4bce9813-e6f9-4e89-b46f-ff78ef1d5cd4.png)
+
 
 ***
 
