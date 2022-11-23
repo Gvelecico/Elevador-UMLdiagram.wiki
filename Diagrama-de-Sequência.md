@@ -20,8 +20,7 @@
 
 **UC_03 Usuário VIP**
 
-![Sequencial ut2-Página-2 drawio](https://user-images.githubusercontent.com/4358822/203454509-4168b846-9a0c-4a8f-8482-b0c1bf0b2b79.png)
-
+![image](https://user-images.githubusercontent.com/101369072/203634390-994b4c7e-6a11-491f-a151-5842325d77f0.png)
 ***
 
 
@@ -41,8 +40,7 @@
 
 **UC_06 Capacidade Carga**
 
-![Sequencial ut2-Página-5 drawio](https://user-images.githubusercontent.com/4358822/203456390-8a6b830b-6d01-4f85-801e-644c23f5abe4.png)
-
+![image](https://user-images.githubusercontent.com/101369072/203634567-c49dc073-4e2b-4dd7-a052-1023798ff032.png)
 ***
 
 
