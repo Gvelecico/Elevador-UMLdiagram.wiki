@@ -5,7 +5,8 @@
 
 **UC_01 Gerenciador de elevadores**
 
-![Diagrama de Sequencia proj2 drawio](https://user-images.githubusercontent.com/4358822/203451746-3fd9a93a-0cb0-4f47-8359-3b189eb05c87.png)
+![Diagrama de Sequencia proj2 drawio (1)](https://user-images.githubusercontent.com/4358822/203453137-dddf38cc-5907-433a-ac73-6e5681d6ddda.png)
+
 
 ***
 
