@@ -27,6 +27,8 @@
 
 **UC_04 Detecta Incêndio**
 
+![Sequencial ut2-Página-3 drawio](https://user-images.githubusercontent.com/4358822/203455345-9cad1bce-e4d6-4056-9dec-83d6b312de7e.png)
+
 
 ***
 
