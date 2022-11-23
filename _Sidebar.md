@@ -6,7 +6,7 @@
 * [Casos de Uso](https://github.com/Gvelecico/teste/wiki/Casos-de-Uso)<br>
 * [Diagrama de Classes](https://github.com/Gvelecico/teste/wiki/Diagrama-de-Classes)<br>
 * [Diagrama de Sequência](https://github.com/Gvelecico/teste/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
-* [Diagrama de Estados]()<br>
+* [Diagrama de Estados](https://github.com/Gvelecico/teste/wiki/Diagrama-de-Estados)<br>
 * [Diagrama de Atividades](https://github.com/Gvelecico/teste/wiki/Diagrama-de-atividades)<br>
 * [Diagrama de Componentes e Implantação]()
 
