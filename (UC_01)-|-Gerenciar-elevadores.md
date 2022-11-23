@@ -3,7 +3,7 @@
 |:-----------|--------------------------| --------------------------|  --------------------------|
 |Identificação | UC_01|
 |Função| Gerencia elevadores |
-|Atores | Usuario Master, Operador, Sistema|
+|Atores | Usuário Master, Usuário, Operador, Sistema|
 |Pré-condições| O elevador já estar em pré-funcionamento e no sistema|
 |Pós-condições| Elevadores obedecem aos comandos dados.|
 |Fluxo Principal|<strong>Ator: Usuario Master </strong> <br> 1. Usuario cria os usuarios dos demais colaboradores da operação especifica  | <strong> Sistema </strong> <br> 2. Gera log das mudanças feitas no sistema | <strong> Ator: Operador </strong> <br> 3. Operador entra com a sua conta de usuario e começa a poder operar os elevadores que estão no sistema . |
