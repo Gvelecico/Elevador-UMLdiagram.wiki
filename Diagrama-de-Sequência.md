@@ -41,6 +41,7 @@
 
 **UC_06 Capacidade Carga**
 
+![Sequencial ut2-Página-5 drawio](https://user-images.githubusercontent.com/4358822/203456390-8a6b830b-6d01-4f85-801e-644c23f5abe4.png)
 
 ***
 
